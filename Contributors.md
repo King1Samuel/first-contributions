@@ -18,6 +18,7 @@
 - [Jeremiah Isaacson](https://github.com/jeremiahjordanisaacson)
 - [Adnan Aftab](https://github.com/AdnanAftab1/)
 - [Paras Parte](https://github.com/parasparte12)
+- [Eze Samuel Uchechukwu] (https://github.com/King1Samuel)
 - [Sharyu Patil](http://github.com/Sharyupatil01)
 -[Bankole Theophilus](https://github.com/phynnoex)
 - [Abhishek bhatt](https://github.com/abhirbhatt)
